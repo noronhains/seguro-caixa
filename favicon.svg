@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Casa com "coberto": a mesma marca que o hub usa -->
+  <rect width="64" height="64" rx="14" fill="#0d4a4f"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path d="M13 31 32 15l19 16" stroke="#ffffff"/>
+    <path d="M19 27v21h26V27" stroke="#ffffff"/>
+    <path d="m25 37 5 5 9-10" stroke="#ed7d1c"/>
+  </g>
+</svg>

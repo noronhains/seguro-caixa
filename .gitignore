@@ -1,0 +1,4 @@
+node_modules/
+*.json.bak
+minha-apolice*.json
+seguro-residencial-*.json

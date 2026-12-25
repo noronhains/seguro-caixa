@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Aqui a pessoa digita CPF, apólice e o que tem em casa. A política abaixo impede que qualquer script de fora rode e que a página mande algo para outro endereço. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' blob: data:; manifest-src 'self'; worker-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Guia do seguro residencial</title>
+<meta name="description" content="Veja o que o CAIXA Seguro Residencial cobre em cada plano, o que fazer quando acontece um sinistro, os documentos e os prazos da lei. Com inventário da casa que fica só no seu aparelho.">
+<meta name="theme-color" content="#0d4a4f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Guia do seguro residencial">
+<meta property="og:description" content="O que está coberto em cada plano, o passo a passo do sinistro e o inventário da casa.">
+<meta property="og:url" content="https://noronhains.github.io/seguro-caixa/">
+<link rel="canonical" href="https://noronhains.github.io/seguro-caixa/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<a class="pular" href="#tela">Ir para o conteúdo</a>
+<header>
+  <a class="marca" href="#assistencias"><img src="favicon.svg" alt="" width="32" height="32">Seguro da casa</a>
+  <nav aria-label="Áreas da página">
+    <a href="#assistencias" data-ic="assistencias">Assistência</a>
+    <a href="#coberturas" data-ic="coberturas">Coberturas</a>
+    <a href="#sinistro" data-ic="sinistro">Sinistro</a>
+    <a href="#inventario" data-ic="inventario">Inventário</a>
+    <a href="#apolice" data-ic="nota">Apólice</a>
+  </nav>
+</header>
+<main id="tela"><noscript><div class="largura"><h1>Guia do seguro residencial</h1><p>Esta página precisa de JavaScript. Para falar com a seguradora: assistência 24 horas no 0800 722 4926 e aviso de sinistro no 0800 722 4923.</p></div></noscript></main>
+<footer>
+  <div class="largura">
+    <p>Página independente, feita por um cliente. Não é da CAIXA nem da seguradora: em caso de diferença, vale a sua apólice.</p>
+    <p>Assistências conforme o Guia de Assistências CAIXA Seguro Residencial (V10). Os limites são por ano de vigência, o que passar deles é por conta do segurado e, em geral, o material não está incluído.</p>
+  </div>
+</footer>
+<div id="aviso" role="status"></div>
+</body>
+</html>
